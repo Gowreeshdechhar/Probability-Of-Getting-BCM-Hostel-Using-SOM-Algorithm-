@@ -1,0 +1,201 @@
+Student_ID,Category,Family_Income,Distance_km,CGPA,Gender,Hostel_Allocated
+S001,ST,"50,000",242.0 km,9.7,FEMALE,YES
+S002,OBC,,55.12,,MALE,YES
+S003,Sc,"80,000",112.0 km,7.35,Male,NO
+S004,GEN,19542,134.6 km,5.33,M,no
+S005,General,,29.5 km,9.19,MALE,no
+S006,Sc,,285.0 km,9.46,m,No
+S007,ST,"20,000",293.59,8.24,Male,YES
+S008,sc,83553,139.1 km,7.79,male,no
+S009,GEN,"70,000",22.04,9.01,m,No
+S010,sc,"60,000",5.76,,male,yes
+S011,OBC,49k,10.56,8.51,Male,No
+S012,st,97582,94.4 km,8.31,f,no
+S013,GEN,31052,28.1 km,7.59,f,NO
+S014,SC,"20,000",143.2 km,7.74,FEMALE,no
+S015,GEN,29321,47.8 km,6.35,Male,No
+S016,General,"80,000",216.5 km,9.69,FEMALE,no
+S017,OBC,,37.3 km,9.53,Female,No
+S018,SC,45144,190.97,,M,no
+S019,SC,29702,135.7 km,6.81,MALE,yes
+S020,st,45499,84.43,,F,Yes
+S021,ST,24k,27.8 km,8.04,f,Yes
+S022,st,34k,55.1 km,5.27,FEMALE,no
+S023,ST,61006,48.11,,F,YES
+S024,sc,90598,62.94,8.96,F,yes
+S025,sc,"70,000",193.1 km,6.64,M,Yes
+S026,General,"20,000",65.61,8.18,Female,YES
+S027,Sc,,18.9 km,7.79,FEMALE,No
+S028,General,55312,213.43,7.75,Male,No
+S029,Obc,51240,83.1,9.11,male,NO
+S030,SC,49591,221.69,,F,No
+S031,General,53k,,8.04,M,No
+S032,GEN,91947,11.3 km,5.97,M,no
+S033,General,,193.08,9.59,F,NO
+S034,OBC,82k,175.13,7.72,m,NO
+S035,sc,78431,115.07,8.88,MALE,No
+S036,ST,86k,184.22,7.59,FEMALE,no
+S037,General,22k,69.8 km,8.05,M,no
+S038,General,39678,36.51,9.48,Male,Yes
+S039,SC,37k,283.06,,Male,YES
+S040,sc,70k,89.8 km,,FEMALE,NO
+S041,st,71k,280.3 km,7.58,m,NO
+S042,sc,34396,105.8 km,8.23,female,NO
+S043,General,"70,000",260.51,9.86,m,no
+S044,GEN,43681,222.46,5.4,Female,yes
+S045,obc,48k,103.5,7.77,MALE,No
+S046,OBC,"60,000",36.6 km,6.77,Male,no
+S047,ST,"30,000",,5.65,f,yes
+S048,Obc,"20,000",87.78,8.84,male,Yes
+S049,SC,"60,000",234.5 km,7.54,F,no
+S050,Obc,20k,181.51,6.26,male,yes
+S051,SC,"60,000",34.9 km,7.9,female,No
+S052,SC,"20,000",259.84,5.22,FEMALE,no
+S053,OBC,74k,54.09,8.88,F,yes
+S054,st,86k,156.43,9.52,male,yes
+S055,General,"80,000",74.22,9.37,FEMALE,No
+S056,General,48k,235.13,6.0,female,YES
+S057,OBC,"50,000",36.4 km,6.4,M,YES
+S058,Sc,"30,000",107.56,,female,YES
+S059,SC,20544,219.9 km,8.73,male,No
+S060,st,"70,000",31.6 km,6.49,female,YES
+S061,General,49k,164.5 km,6.26,FEMALE,No
+S062,GEN,31800,213.83,8.03,Female,NO
+S063,Sc,64k,295.5 km,9.04,Male,yes
+S064,Obc,54142,21.1 km,6.13,male,NO
+S065,obc,"80,000",288.0 km,,FEMALE,NO
+S066,Sc,24k,172.66,,male,yes
+S067,OBC,,281.2 km,7.35,f,no
+S068,sc,84k,221.9 km,7.93,female,Yes
+S069,Sc,"60,000",129.9 km,7.45,Male,Yes
+S070,OBC,"50,000",18.1 km,6.93,MALE,No
+S071,ST,80826,182.55,7.32,FEMALE,No
+S072,SC,29k,39.0 km,6.17,FEMALE,Yes
+S073,Obc,48k,181.7 km,6.62,MALE,NO
+S074,obc,"70,000",77.7 km,8.71,MALE,no
+S075,SC,"20,000",254.2 km,7.27,female,Yes
+S076,SC,50k,,9.12,Male,No
+S077,obc,"80,000",14.44,7.3,female,no
+S078,Obc,"40,000",212.43,8.5,MALE,NO
+S079,ST,66k,186.3,8.63,female,Yes
+S080,st,"60,000",208.2 km,9.99,female,YES
+S081,st,"20,000",218.7 km,7.97,FEMALE,NO
+S082,Sc,36292,106.49,8.29,MALE,no
+S083,General,,191.0 km,9.31,female,YES
+S084,Obc,45501,253.23,6.29,f,NO
+S085,OBC,"80,000",19.17,7.47,FEMALE,no
+S086,GEN,"80,000",83.6 km,6.58,F,yes
+S087,GEN,48907,110.88,5.96,MALE,no
+S088,OBC,67542,,8.89,F,No
+S089,sc,,183.2 km,6.36,FEMALE,no
+S090,OBC,55k,43.8 km,9.31,F,YES
+S091,SC,"30,000",182.29,,m,Yes
+S092,General,"50,000",,8.75,Male,Yes
+S093,SC,68k,280.7 km,8.78,male,yes
+S094,Obc,28k,266.5,6.45,F,YES
+S095,GEN,"80,000",193.3,5.25,FEMALE,yes
+S096,General,"30,000",78.39,8.53,male,yes
+S097,OBC,78k,191.13,6.59,female,NO
+S098,OBC,61k,259.4 km,8.17,male,NO
+S099,OBC,,65.85,8.84,Male,No
+S100,SC,,202.55,7.62,female,yes
+S101,sc,28k,147.9 km,9.66,f,no
+S102,Obc,23801,13.9,5.15,female,Yes
+S103,sc,"80,000",,5.18,m,NO
+S104,SC,65k,77.3 km,5.49,Male,no
+S105,ST,,89.11,5.79,male,NO
+S106,sc,98049,120.35,7.35,male,yes
+S107,obc,26k,284.26,8.83,M,Yes
+S108,sc,"60,000",205.98,8.33,Male,No
+S109,obc,84251,223.17,8.07,female,yes
+S110,obc,,267.6 km,5.0,M,No
+S111,st,"30,000",211.9 km,6.65,F,no
+S112,GEN,"60,000",165.8 km,9.14,Male,no
+S113,obc,25531,48.0 km,5.17,m,No
+S114,General,60276,194.6,5.53,Female,yes
+S115,OBC,"20,000",288.5,7.79,f,Yes
+S116,ST,47435,61.15,8.19,f,Yes
+S117,Sc,88k,75.7 km,7.2,male,No
+S118,ST,"40,000",81.16,6.64,male,No
+S119,GEN,"80,000",29.32,7.72,female,yes
+S120,GEN,62k,229.0,7.43,FEMALE,Yes
+S121,Sc,23k,106.44,,F,No
+S122,ST,36692,120.1 km,,F,NO
+S123,Obc,"40,000",69.5 km,,female,no
+S124,General,80k,12.1 km,7.53,f,yes
+S125,obc,19045,83.0 km,8.93,MALE,no
+S126,OBC,"20,000",211.93,9.63,female,Yes
+S127,General,55177,40.7 km,6.39,M,no
+S128,SC,"70,000",27.7 km,7.85,male,NO
+S129,General,45352,195.65,5.97,male,NO
+S130,General,85k,58.0 km,,MALE,yes
+S131,sc,"60,000",147.81,6.3,male,YES
+S132,Sc,"70,000",37.53,5.33,f,Yes
+S133,GEN,,23.1 km,5.03,female,YES
+S134,Sc,36748,34.7,6.58,FEMALE,No
+S135,OBC,26041,132.1 km,6.61,female,yes
+S136,Obc,"70,000",123.45,8.76,F,Yes
+S137,SC,15319,157.81,9.51,female,yes
+S138,sc,65938,4.47,9.53,F,YES
+S139,sc,"40,000",182.2 km,9.82,M,NO
+S140,General,87k,44.3 km,5.82,f,yes
+S141,GEN,"30,000",199.5 km,6.6,Female,Yes
+S142,SC,"60,000",16.62,6.12,female,YES
+S143,General,89k,298.75,8.71,MALE,No
+S144,obc,"70,000",214.8 km,5.69,male,no
+S145,obc,"30,000",281.51,9.33,F,Yes
+S146,obc,26k,26.7 km,9.69,F,No
+S147,sc,,91.05,6.91,m,no
+S148,General,88k,,6.8,F,No
+S149,Obc,88620,254.19,6.66,male,YES
+S150,st,,295.4 km,7.01,f,Yes
+S151,obc,"40,000",111.84,8.76,male,Yes
+S152,obc,64042,71.35,5.52,f,yes
+S153,Sc,35k,112.66,,F,no
+S154,Sc,"60,000",196.7 km,,female,yes
+S155,Obc,39629,73.4 km,8.1,FEMALE,No
+S156,Sc,72346,230.9 km,,MALE,YES
+S157,obc,"40,000",89.6 km,7.12,Male,no
+S158,GEN,57085,96.06,8.25,M,No
+S159,ST,43581,133.3 km,,male,Yes
+S160,ST,"80,000",74.58,5.02,Male,Yes
+S161,OBC,"30,000",78.5 km,9.52,F,NO
+S162,Sc,53630,167.6 km,,FEMALE,no
+S163,Sc,94838,129.83,9.69,Male,yes
+S164,sc,"20,000",136.2 km,5.32,Male,No
+S165,GEN,89939,94.45,9.89,Female,YES
+S166,Sc,,290.85,5.96,Male,yes
+S167,ST,76k,259.6 km,,male,No
+S168,Obc,73k,211.66,6.48,FEMALE,no
+S169,sc,71k,,6.02,M,No
+S170,GEN,82k,227.99,,F,NO
+S171,General,"70,000",139.7 km,6.96,F,no
+S172,obc,56065,87.2 km,,M,NO
+S173,Sc,"30,000",267.5 km,5.54,m,YES
+S174,st,"50,000",59.57,9.52,F,no
+S175,Sc,62k,233.9 km,9.82,MALE,NO
+S176,Obc,,189.86,7.97,F,Yes
+S177,General,46k,93.45,6.1,female,no
+S178,obc,37192,74.28,8.55,Female,NO
+S179,sc,67365,53.43,9.92,male,No
+S180,General,88k,9.6,6.7,male,no
+S181,Obc,"20,000",100.98,7.86,m,No
+S182,General,"70,000",81.32,9.33,m,no
+S183,Obc,34k,139.5 km,6.95,F,No
+S184,General,,5.88,5.37,MALE,no
+S185,General,"80,000",139.39,8.68,m,yes
+S186,Sc,71575,245.84,6.57,F,no
+S187,GEN,40k,221.78,6.0,female,YES
+S188,Sc,21765,,,Male,Yes
+S189,General,,134.8 km,,M,yes
+S190,General,"50,000",223.8 km,8.51,m,yes
+S191,Obc,,73.7 km,8.14,m,NO
+S192,GEN,97259,41.39,7.28,M,YES
+S193,obc,26458,223.08,8.89,female,no
+S194,General,16381,158.1 km,6.53,Female,no
+S195,Sc,"60,000",131.1,6.11,male,NO
+S196,st,,,9.41,F,NO
+S197,General,50124,166.69,7.68,F,NO
+S198,GEN,"70,000",164.73,9.04,M,Yes
+S199,st,"60,000",154.31,6.02,F,YES
+S200,OBC,49k,222.8 km,8.54,MALE,No
